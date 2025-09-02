@@ -1,0 +1,6 @@
+inc/dbinfo.inc
+*.pem
+*.log
+.DS_Store
+vendor/
+.env
